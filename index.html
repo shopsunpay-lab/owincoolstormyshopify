@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store – Sản phẩm A</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f8f8;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      max-width: 500px;
+      background: #fff;
+      padding: 20px;
+      margin: 50px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+    h1 {
+      color: #333;
+    }
+    p.price {
+      font-size: 24px;
+      color: #e74c3c;
+      font-weight: bold;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input[type=number] {
+      width: 60px;
+      padding: 5px;
+      font-size: 16px;
+      text-align: center;
+    }
+    input[type=submit] {
+      background-color: #0070ba;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      font-size: 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    input[type=submit]:hover {
+      background-color: #005c99;
+    }
+    .donate {
+      margin-top: 30px;
+      border-top: 1px solid #ddd;
+      padding-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Sản phẩm A</h1>
+  <img src="https://via.placeholder.com/400x300.png?text=San+pham+A" alt="Sản phẩm A">
+  <p class="price">80 USD</p>
+
+  <form action="https://www.paypal.com/cgi-bin/webscr" method="post">
+    <input type="hidden" name="cmd" value="_xclick">
+    <input type="hidden" name="business" value="Dee200014Blanche794@outlook.com">
+    <input type="hidden" name="item_name" value="Sản phẩm A">
+    <input type="hidden" name="amount" value="80.00">
+    <input type="hidden" name="currency_code" value="USD">
+
+    <label for="quantity">Số lượng (tối đa 10):</label>
+    <input type="number" id="quantity" name="quantity" value="1" min="1" max="10">
+
+    <input type="submit" value="Mua ngay – PayPal">
+  </form>
+
+  <div class="donate">
+    <h2>Hoặc thanh toán tùy số tiền</h2>
+    <form action="https://www.paypal.com/donate" method="post">
+      <input type="hidden" name="business" value="Dee200014Blanche794@outlook.com">
+      <input type="hidden" name="currency_code" value="USD">
+      <input type="submit" value="Thanh toán (tự nhập số tiền)">
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
